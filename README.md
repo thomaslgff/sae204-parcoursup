@@ -12,6 +12,15 @@ Projet de BUT Informatique (1re année) : modélisation, création et exploitati
 | `analyse/` | `analyse_vue.py` | Analyse statistique (pandas, numpy, matplotlib) |
 | `docs/` | `diaporama_sae204.pdf` | Présentation des résultats |
 
+## Schéma de la base (`parcoursup2`)
+
+15 tables, de la géographie jusqu'aux résultats d'admission :
+
+- **Géographie :** `_region`, `_academie`, `_departement`, `_commune`
+- **Offre de formation :** `_etablissement`, `_filiere`, `_formation`, `_session`
+- **Profils des candidats :** `_type_bac`, `_mention_bac`, `_regroupement`
+- **Admissions :** `_admissions_generalites`, `_admissions_selon_type_neo_bac`, `_effectif_selon_mention`, `_rang_dernier_appele_selon_regroupement`
+
 ## Analyse statistique
 
 - **Variable à expliquer :** pourcentage de filles admises
