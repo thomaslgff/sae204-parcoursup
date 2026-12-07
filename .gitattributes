@@ -1,0 +1,2 @@
+# Les fichiers SQL comptent dans les langages affichés par GitHub
+*.sql linguist-detectable=true linguist-language=PLpgSQL
